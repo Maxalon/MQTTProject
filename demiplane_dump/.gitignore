@@ -1,0 +1,6 @@
+# scraper outputs — data dumps stay local
+api_*.json
+network_log_*.json
+rendered_dom_*.html
+rendered_text_*.txt
+screenshot_*.png
