@@ -1,0 +1,82 @@
+{
+  "name": "Jian (坚, steadfast/solid)",
+  "pronouns": "they/them",
+  "id": "2221295",
+  "uuid": "457466eb-4025-4fdc-a7b1-d1e0ca41baad",
+  "owner": "maxalon",
+  "level": 0,
+  "nexus": "avatarlegends",
+  "sheet": "earthbending",
+  "created": "2026-07-04T12:43:02.761418+00:00",
+  "updated": "2026-07-04T20:12:09.16612+00:00",
+  "playbook": "The Hammer",
+  "training": "Earthbending",
+  "era": "The Korra Era",
+  "hometown": "Ba Sing Se",
+  "fighting_style": "Stand your ground",
+  "demeanor": "playful, determined",
+  "look": "worn nobility over practical soldier's kit, wrapped scarred hands, planted stance, a hidden signet turned against the palm",
+  "sigil": "a gold owl-griffin on black, ringed by an Earth Kingdom key-fret border — the watchful guardian: owl's vigilance, lion's strength, the beast that sees in the dark and does not leave its post",
+  "backgrounds": [
+    "Military",
+    "Privileged"
+  ],
+  "moves": [
+    "Walls Can't Hold Me",
+    "Stand and Fight"
+  ],
+  "techniques": [
+    {
+      "name": "Protect",
+      "level": "Learned",
+      "kind": "universal"
+    },
+    {
+      "name": "Earth Armor",
+      "level": "Mastered",
+      "kind": "earthbending"
+    }
+  ],
+  "playbook_feature": {
+    "name": "Bringing Them Down",
+    "adversary": "Leojong (recruited Jian into Korvias army but still believes she was right back then)",
+    "goal": "Expose them",
+    "progress": 1
+  },
+  "stats": [
+    "Creativity",
+    "Focus",
+    "Harmony",
+    "Passion"
+  ],
+  "boost": "Passion +1",
+  "conditions": [
+    "Afraid",
+    "Angry",
+    "Guilty",
+    "Insecure",
+    "Troubled"
+  ],
+  "live_values_note": "Stat ratings, Balance position, marked Conditions and Fatigue are computed by Demiplane's engine and are not stored as plain values in the sheet payload; only the Passion boost is recorded.",
+  "history": [
+    {
+      "kicker": "The injustice",
+      "body": "When the Earth Queen was assassinated and Ba Sing Se collapsed into anarchy, the walls that had always protected my noble family meant nothing. The sector was overrun, my father was killed, and I learned that privilege is no shield once order fails. But the deeper injustice was who paid for it: not the powerful, who fled, but everyone left with no wall to stand behind. I decided to become that wall."
+    },
+    {
+      "kicker": "The example",
+      "body": "My father. When the walls fell and the other nobles fled the sector to save their own skins, he stayed and spent everything he had holding the line for our household and the people who'd sheltered with us. He didn't have the strength to win that fight. But he had the strength to stand, and he refused to move while there was still someone behind him to protect, right up until it killed him. That's the force I want to embody, the kind that becomes a wall for others and won't be moved."
+    },
+    {
+      "kicker": "The discipline",
+      "body": "My mother. Noble-born and iron-calm, she raised me on courtesy, patience, and the discipline of the measured response, the art of knowing when not to strike. She's alive, but in hiding now. Every time I choose the word over the fist, it's her voice I'm listening to."
+    },
+    {
+      "kicker": "The keepsake",
+      "body": "My father's signet ring, carved with our house's owl-griffin. I wear it turned inward, the sigil pressed against my palm, so no one in Republic City can name the fallen house I come from, hiding it protects my mother, too. I turn it right-side-out only when I need to remember who I am."
+    }
+  ],
+  "backstory": "Jian\n\nThey/them · A fallen noble house of Ba Sing Se\n\nName: Jian (坚 — steadfast, solid, unyielding)\nSigil: a gold owl-griffin on black, ringed by an Earth Kingdom key-fret border — the watchful guardian: owl's vigilance, lion's strength, the beast that sees in the dark and does not leave its post\n\nThe house that could not move\n\nThe Upper Ring taught Jian that some things are permanent. The great walls of Ba Sing Se. The order of the court. The name of their house — old, landed, respectable, its owl-griffin carved into the ring their father wore and the lintel above their door. Jian grew up certain all of it would stand forever, the way children of privilege do.\n\nTheir mother taught them the discipline beneath the privilege. Iron-calm and exacting, she drilled Jian in courtesy, in patience, in the measured response — the noble art of knowing when not to speak and when not to strike. Their father taught the other half. He was a large, quiet man who believed strength was a debt you owed to the people standing behind you, and he carried it without complaint or fanfare.\n\nThen the Earth Queen was assassinated, and everything that could not move came down at once.\n\nThe fall\n\nBa Sing Se ate itself. With the crown gone, the city dissolved into riot and reprisal, and the mob turned on the sector that had lorded over it for generations. The other nobles ran — packed what gold they could carry and were gone before the fires reached their gates. Jian's father did not run. He stood in the doorway of their home with the household and half the street sheltering behind him, and he held the line, because there was no one else to do it and because standing was the only thing left to give. He did not have the strength to win that fight. He had the strength to not move. It killed him.\n\nJian lived. Their mother lived, and vanished into hiding — a known name from a hated house had become a target. Jian kept the ring.\n\nThat is the injustice that made Jian who they are: the walls that had always protected them meant nothing once order failed, and it wasn't the powerful who paid for the collapse — they fled — but everyone left with no wall to stand behind. Jian decided, kneeling in the wreckage, to become that wall.\n\nThe wall that became a cage\n\nInto that ruin came Kuvira, offering the one thing Jian had just watched die: a wall. Order, imposed by overwhelming force, on a world that had proven it would devour anyone left unprotected. To a young noble standing in the ashes of their own house, the Great Uniter didn't look like a conqueror. She looked like the answer. Jian enlisted.\n\nThey were good at it — the part Jian doesn't say aloud. The same rooted, immovable strength their father died holding, Jian learned to swing, and the Empire had endless use for someone who could stand in a breach and break whatever came through it. An officer named Laojong saw the furious, privileged kid and saw potential; he recruited Jian, mentored them, gave the grief a shape and a purpose. For a while, Jian believed they were building the wall that would keep another sector from ever burning.\n\nThen the wall became a cage. Reunification curdled into conquest. \"Order\" became re-education camps and boots on necks — the very overwhelming force Jian had joined to stop the anarchy now grinding down the people it claimed to save. The line Jian couldn't cross was the day protection became empire: Kuvira refusing to hand the power back, ready to break the world rather than loosen her grip.\n\nJian deserted. It was the first time they had ever pulled the punch instead of throwing it — and they made that single pulled punch the shape of the rest of their life. Laojong never forgave it. To him, Jian didn't find a conscience; Jian turned coward and traitor the moment the cause got hard.\n\nNow\n\nThe Empire fell. The war ended. And Jian — a veteran of a beaten cause, carrying a dead father's ring and a mother in hiding they can't safely visit — drifted to Republic City, crowded enough with Earth Kingdom refugees that a fallen noble can disappear into the mass.\n\nNot entirely, though — because Laojong is here too. He didn't drift; he arrived. Reinvented, laundered, respectable, a man of standing who buried the Empire's ideology inside a legitimate life and still, privately, believes every word of it was right. Jian knows the truth because Jian stood next to it. And Jian means to drag that truth into the light — knowing the same act could expose their own record, the things those hands did before the conscience woke.\n\nSo Jian lives between two inheritances. The father's example: become a wall, and do not move for the people behind you. The mother's discipline: know when not to strike. A Hammer hunting for the fights worth having and the ones worth walking away from — still deciding, every single time, exactly how hard to hit.\n\n\nIf the era changes\n\nMost of this is era-proof — the family, the fall of Ba Sing Se, the father's death, the mother's discipline, the Hammer's whole struggle survive any setting. Only two threads are Korra-specific:\n\n\nKuvira → any tyrant/warlord. Swap the name and \"the Empire\" for whatever authoritarian force fits your era; the arc (order out of anarchy → conquest → desertion) works against any of them.\nRepublic City / post-war → your campaign's place and time. Laojong just needs somewhere to hide and reinvent himself.\n\n\nChange those, and Jian slots into an Aang-era game — or anywhere else — untouched.",
+  "source_url": "https://app.demiplane.com/nexus/avatarlegends/character-sheet/457466eb-4025-4fdc-a7b1-d1e0ca41baad",
+  "captured_via": "server-rendered Next.js flight payload (no browser needed)"
+}
