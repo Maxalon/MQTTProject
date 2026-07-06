@@ -1,0 +1,10 @@
+# scraper outputs — data dumps stay local
+api_*.json
+network_log_*.json
+rendered_dom_*.html
+rendered_text_*.txt
+screenshot_*.png
+# browser-free extractor outputs
+character_*.json
+flight_raw_*.txt
+stream_engines_*.txt
